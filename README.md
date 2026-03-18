@@ -1,35 +1,52 @@
-# AI Resume Search using Endee
+#  Smart Resume Finder (AI-Powered Search)
 
-## 🚀 Project Overview
-This project is a semantic resume search system built using Java and Spring Boot. It demonstrates how search can be performed based on meaning rather than exact keyword matching.
+##  Project Overview
+Smart Resume Finder is a web-based application that enables users to search resumes across multiple domains such as Engineering, Medical, Teaching, and Business.
 
-## 🔥 Features
+This project demonstrates a simplified version of **AI-powered semantic search**, inspired by vector database concepts using Endee.
+
+---
+
+##  Features
+-  Keyword-based resume search
+-  Semantic-like matching (skills-based filtering)
+-  Domain filtering (Engineering, Medical, Teaching, Business)
+-  Highlighted search results
+-  Result count display
+-  Modern UI with animations and glassmorphism
+-  Fast backend using Spring Boot
+
+---
+
+##  System Design
+
+### Frontend:
+- HTML, CSS, JavaScript
+- Responsive UI with animations
+
+### Backend:
+- Java + Spring Boot
 - REST API for searching resumes
-- Semantic-like search using similarity logic
-- Scalable design for vector database integration
-- Built using Spring Boot
 
-## 🧠 How it Works
-1. User enters a query (e.g., "Java developer")
-2. Query is processed and compared with stored resumes
-3. Matching resumes are returned based on similarity
+### Data Handling:
+- Resume data stored as JSON / in-memory list
+- Filtered using search query + domain
 
-## 🛠️ Tech Stack
-- Java
-- Spring Boot
-- Maven
-- Endee (conceptual integration)
+---
 
-## 📦 API Endpoints
+##  Use of Endee (Vector DB Concept)
 
-### Home
-GET /
-→ API status
+Although this project uses a simplified approach, it is designed based on **vector database principles**:
 
-### Search
-GET /search?query=Java
+- Data can be converted into embeddings
+- Queries can be matched using similarity search
+- Endee can be integrated to replace keyword matching with semantic search
 
-## ▶️ Run Project
+ This makes the system scalable for real AI applications like:
+- Resume screening
+- Recommendation systems
+- RAG (Retrieval-Augmented Generation)
 
-```bash
-.\mvnw.cmd spring-boot:run
+---
+
+##  API Endpoint
